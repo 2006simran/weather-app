@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather Application</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header>
+    <h1>Weather Application</h1>
+    <p>Check real-time weather updates for your city</p>
+</header>
+
+<main>
+
+    <section class="search-section">
+        <h2>Search for a City</h2>
+        <div class="search-box">
+            <input type="text" id="city-input" placeholder="Enter city name..." />
+            <button id="search-btn">Search</button>
+            <button id="refresh-btn">Refresh</button>
+        </div>
+    </section>
+
+    <hr />
+
+    <section class="favorites-section">
+        <h2>Your Favorite Cities</h2>
+        <div class="favorite-input">
+            <input type="text" id="fav-city-input" placeholder="Enter city to save..." />
+            <button id="add-fav-btn">Add to Favorites</button>
+        </div>
+        <ul id="favorite-list"></ul>
+    </section>
+
+    <hr />
+
+    <section class="weather-info">
+        <h2>Current Weather</h2>
+
+        <div id="current-weather" class="current-weather-box">
+            <h3 id="city-name"></h3>
+            <p id="temperature"></p>
+            <p id="weather-description"></p>
+            <p id="humidity"></p>
+            <p id="wind-speed"></p>
+            <p id="error" style="color:red;"></p>
+        </div>
+
+        <div class="unit-toggle">
+            <button id="toggle-btn">Toggle °C/°F</button>
+            <span id="unit-label">Celsius (°C)</span>
+        </div>
+    </section>
+
+    <hr />
+
+    <section class="forecast">
+        <h2>3-Day Weather Forecast</h2>
+        <div class="forecast-days" id="forecast-days"></div>
+    </section>
+
+</main>
+
+<footer>
+    <p>Designed by Simranjeet Kaur</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

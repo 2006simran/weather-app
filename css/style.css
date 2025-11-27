@@ -1,0 +1,185 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: "Arial", sans-serif;
+  background-color: #e0f0ff;
+  text-align: center;
+  color: #333;
+}
+
+/* HEADER */
+header {
+  background-color: #0072ff;
+  color: white;
+  padding: 15px;
+}
+
+/* MAIN CONTAINER */
+main {
+  background-color: white;
+  width: 90%;
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* SECTION HEADINGS */
+.search-section h2,
+.favorites-section h2,
+.weather-info h2,
+.forecast h2 {
+  color: #0072ff;
+  margin-bottom: 10px;
+}
+
+/* SEARCH BOX */
+.search-box {
+  margin-bottom: 15px;
+}
+
+#city-input,
+#fav-city-input {
+  width: 65%;
+  padding: 8px;
+  border: 1px solid #0072ff;
+  border-radius: 4px;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* MAIN BUTTONS */
+#search-btn,
+#add-fav-btn,
+#refresh-btn,
+#toggle-btn {
+  padding: 8px 12px;
+  margin-left: 5px;
+  background-color: #0072ff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+}
+
+/* FAVORITES SECTION */
+.favorites-section {
+  background: #f0faff;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+#favorite-list {
+  list-style: none;
+  padding: 0;
+}
+
+#favorite-list li {
+  padding: 10px;
+  background: #fff;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.fav-btns button {
+  padding: 5px 7px;
+  background: #ffb703;
+  border: none;
+  border-radius: 4px;
+}
+
+/* CURRENT WEATHER */
+.weather-info {
+  margin-top: 20px;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+/* UNIT TOGGLE */
+.unit-toggle {
+  margin-top: 15px;
+}
+
+#unit-label {
+  margin-left: 10px;
+  font-weight: bold;
+}
+
+/* FORECAST SECTION */
+.forecast {
+  margin-top: 20px;
+}
+
+/* ARRANGE FORECAST CARDS IN ROW */
+.forecast-days {
+  display: flex;
+  justify-content: center;    /* Center all cards */
+  align-items: flex-start;
+  gap: 20px;                   /* Space between cards */
+  flex-wrap: wrap;             /* Wrap on small screens */
+  margin-top: 15px;
+}
+
+/* FORECAST CARD DESIGN */
+.day-card {
+  background: #fff;
+  padding: 15px;
+  width: 160px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0px 3px 10px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+/* HOVER EFFECT */
+.day-card:hover {
+  transform: translateY(-5px);
+}
+
+/* RESPONSIVE DESIGN */
+@media only screen and (max-width: 600px) {
+  body {
+      font-size: 14px;
+  }
+
+  main {
+      width: 95%;
+  }
+
+  .day-card {
+      width: 90%;
+  }
+}
+
+@media only screen and (min-width: 601px) and (max-width: 900px) {
+  body {
+      font-size: 16px;
+  }
+
+  .day-card {
+      width: 45%;
+  }
+}
+
+@media only screen and (min-width: 901px) {
+  body {
+      font-size: 18px;
+  }
+
+  .day-card {
+      width: 160px; /* desktop size */
+  }
+}
